@@ -126,12 +126,14 @@ export const CharactersDirectoryModal: React.FC<CharactersDirectoryModalProps> =
       aria-label="Battleworld Characters Directory"
       onClick={onClose}
       className={`fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[rgba(5,7,10,0.78)] backdrop-blur-sm transition-[padding] duration-300 ${
-        profileOpen ? 'lg:pr-[468px] lg:justify-start' : ''
+        profileOpen ? 'lg:pr-[480px]' : ''
       }`}
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="animate-atlas-fade-in relative flex flex-col w-full max-w-6xl h-[88vh] max-h-[880px] border overflow-hidden"
+        className={`animate-atlas-fade-in relative flex flex-col w-full h-[88vh] max-h-[880px] border overflow-hidden ${
+          profileOpen ? 'max-w-full' : 'max-w-6xl'
+        }`}
         style={GLASS_MODAL_STYLE}
       >
         <CornerFiligreeSet size={18} color="rgba(201, 164, 92, 0.56)" />
