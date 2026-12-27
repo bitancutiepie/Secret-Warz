@@ -60,6 +60,7 @@ type AtlasAction =
   | { type: 'TOGGLE_AUDIO' }
   | { type: 'SET_AUDIO'; enabled: boolean }
   | { type: 'COMPLETE_INTRO' }
+  | { type: 'REPLAY_INTRO' }
   | { type: 'FLY_TO'; domainId: string }
   | { type: 'TOGGLE_READ_ID'; id: string }
   | { type: 'RESET_CAMERA' };
@@ -136,6 +137,14 @@ function atlasReducer(state: AtlasState, action: AtlasAction): AtlasState {
       return { ...state, audioEnabled: action.enabled };
     case 'COMPLETE_INTRO':
       return state.introComplete ? state : { ...state, introComplete: true };
+    case 'REPLAY_INTRO':
+      return {
+        ...state,
+        introComplete: false,
+        activeModal: null,
+        searchOpen: false,
+        selectedCharacterId: null,
+      };
     case 'FLY_TO':
       return {
         ...state,
@@ -181,6 +190,7 @@ export interface AtlasStoreValue extends AtlasState {
   toggleAudio: () => void;
   setAudio: (enabled: boolean) => void;
   completeIntro: () => void;
+  replayIntro: () => void;
   flyTo: (domainId: string) => void;
   toggleReadId: (id: string) => void;
   resetCamera: () => void;
@@ -213,6 +223,7 @@ export function AtlasProvider({ children }: { children: ReactNode }) {
   const toggleAudio = useCallback(() => dispatch({ type: 'TOGGLE_AUDIO' }), []);
   const setAudio = useCallback((enabled: boolean) => dispatch({ type: 'SET_AUDIO', enabled }), []);
   const completeIntro = useCallback(() => dispatch({ type: 'COMPLETE_INTRO' }), []);
+  const replayIntro = useCallback(() => dispatch({ type: 'REPLAY_INTRO' }), []);
   const flyTo = useCallback((domainId: string) => dispatch({ type: 'FLY_TO', domainId }), []);
   const toggleReadId = useCallback((id: string) => dispatch({ type: 'TOGGLE_READ_ID', id }), []);
   const resetCamera = useCallback(() => dispatch({ type: 'RESET_CAMERA' }), []);
@@ -235,6 +246,7 @@ export function AtlasProvider({ children }: { children: ReactNode }) {
       toggleAudio,
       setAudio,
       completeIntro,
+      replayIntro,
       flyTo,
       toggleReadId,
       resetCamera,
@@ -256,6 +268,7 @@ export function AtlasProvider({ children }: { children: ReactNode }) {
       toggleAudio,
       setAudio,
       completeIntro,
+      replayIntro,
       flyTo,
       toggleReadId,
       resetCamera,

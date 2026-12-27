@@ -277,6 +277,76 @@ class RoyalSoundscape {
     }
   }
 
+  public playIntroBeat(beat: 1 | 2 | 3 | 4): void {
+    if (!this.enabled) return;
+    const ctx = this.ensureContext();
+    const master = this.masterGain;
+    if (!ctx || !master) return;
+    try {
+      const t = ctx.currentTime;
+      if (beat === 1) {
+        const osc = ctx.createOscillator();
+        const g = ctx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(55, t);
+        osc.frequency.exponentialRampToValueAtTime(78, t + 1.4);
+        const f = ctx.createBiquadFilter();
+        f.type = 'lowpass';
+        f.frequency.setValueAtTime(160, t);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.linearRampToValueAtTime(0.06, t + 0.35);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 1.6);
+        osc.connect(f);
+        f.connect(g);
+        g.connect(master);
+        osc.start(t);
+        osc.stop(t + 1.65);
+      } else if (beat === 2) {
+        const sub = ctx.createOscillator();
+        const sg = ctx.createGain();
+        sub.type = 'sine';
+        sub.frequency.setValueAtTime(140, t);
+        sub.frequency.exponentialRampToValueAtTime(34, t + 0.75);
+        sg.gain.setValueAtTime(0.16, t);
+        sg.gain.exponentialRampToValueAtTime(0.0001, t + 0.85);
+        sub.connect(sg);
+        sg.connect(master);
+        sub.start(t);
+        sub.stop(t + 0.9);
+      } else if (beat === 3) {
+        [293.66, 440, 587.33].forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const g = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(freq, t + i * 0.09);
+          g.gain.setValueAtTime(0.0001, t + i * 0.09);
+          g.gain.linearRampToValueAtTime(0.04, t + i * 0.09 + 0.08);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + i * 0.09 + 0.9);
+          osc.connect(g);
+          g.connect(master);
+          osc.start(t + i * 0.09);
+          osc.stop(t + i * 0.09 + 0.95);
+        });
+      } else {
+        [293.66, 349.23, 440, 587.33].forEach((freq) => {
+          const osc = ctx.createOscillator();
+          const g = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, t);
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.linearRampToValueAtTime(0.032, t + 0.14);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + 1.4);
+          osc.connect(g);
+          g.connect(master);
+          osc.start(t);
+          osc.stop(t + 1.45);
+        });
+      }
+    } catch {
+      // Safe fallback
+    }
+  }
+
   public dispose(): void {
     try {
       for (const node of this.droneNodes) {

@@ -11,6 +11,7 @@ import {
   ZoomIn,
   Search,
   Shield,
+  Play,
 } from 'lucide-react';
 import type { DomainRecord, Origin1984Data, ReadingOrderItem } from '../../types/atlas';
 import { CompassDivider, ConfidenceBadge, CornerFiligreeSet } from './RoyalCrests';
@@ -32,6 +33,7 @@ export interface ReadingOrderDrawerProps {
   onClose: () => void;
   onToggleRead: (id: string) => void;
   onFlyTo: (domainId: string) => void;
+  onReplayIntro?: () => void;
 }
 
 type TierFilter = 'all' | ReadingOrderItem['tier'];
@@ -67,6 +69,7 @@ export const ReadingOrderDrawer: React.FC<ReadingOrderDrawerProps> = ({
   onClose,
   onToggleRead,
   onFlyTo,
+  onReplayIntro,
 }) => {
   const [activeTab, setActiveTab] = useState<CodexMode>('reading-order');
   const [tierFilter, setTierFilter] = useState<TierFilter>('all');
@@ -551,6 +554,20 @@ export const ReadingOrderDrawer: React.FC<ReadingOrderDrawerProps> = ({
                   Fan-made reference atlas for exploring Battleworld lore. Ambient audio uses the Web Audio API locally
                   (muted by default).
                 </p>
+                {onReplayIntro && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onClose();
+                      onReplayIntro();
+                    }}
+                    className="mt-4 inline-flex items-center gap-2 px-3.5 py-2 border border-[rgba(201,164,92,0.36)] hover:border-[#e6c887] bg-[rgba(18,24,32,0.68)] text-[11px] uppercase tracking-[0.16em] text-[#e6c887] hover:text-[#f3ede0] transition-colors cursor-pointer"
+                    style={FONT_MONO}
+                  >
+                    <Play className="w-3.5 h-3.5 text-[#38d399]" />
+                    Replay Cinematic Intro
+                  </button>
+                )}
               </div>
             </div>
           )}

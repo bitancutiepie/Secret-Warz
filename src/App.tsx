@@ -61,6 +61,7 @@ export function App() {
     flyTo,
     toggleReadId,
     resetCamera,
+    replayIntro,
   } = useAtlasStore();
 
   const lastHoverSoundId = useRef<string | null>(null);
@@ -336,12 +337,17 @@ export function App() {
             onClose={() => setActiveModal(null)}
             onToggleRead={toggleReadId}
             onFlyTo={handleFlyTo}
+            onReplayIntro={replayIntro}
           />
         </>
       )}
 
-      {/* Brief Skippable Incursion Ignition Intro */}
-      <IntroOverlay visible={!introComplete} onEnter={handleEnterAtlas} />
+      {/* Skippable 4-Beat Doomsday -> Secret-Warz Intro */}
+      <IntroOverlay
+        visible={!introComplete}
+        onEnter={handleEnterAtlas}
+        onBeatChange={(beat) => soundscape.playIntroBeat(beat)}
+      />
     </div>
   );
 }
