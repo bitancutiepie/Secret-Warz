@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Secret Wars: Royal Atlas of Battleworld banner" width="100%">
+  <img src=".github/assets/banner.svg" alt="Secret-Warz: Royal Atlas of Battleworld banner" width="100%">
 </p>
 
 <p align="center">
@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://secret-warz.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-secret--warz.vercel.app-22c58b?style=flat-square&logo=vercel&logoColor=white&labelColor=0e1319"></a>
   <img alt="React 18" src="https://img.shields.io/badge/React-18.3-22c58b?style=flat-square&logo=react&logoColor=white&labelColor=0e1319">
   <img alt="Three.js 0.172" src="https://img.shields.io/badge/Three.js-0.172-c9a45c?style=flat-square&logo=threedotjs&logoColor=white&labelColor=0e1319">
   <img alt="TypeScript 5.7" src="https://img.shields.io/badge/TypeScript-5.7-3178c6?style=flat-square&logo=typescript&logoColor=white&labelColor=0e1319">
@@ -15,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="https://secret-warz.vercel.app">Live demo</a> ·
   <a href="#preview">Preview</a> ·
   <a href="#features">Features</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -78,8 +80,8 @@ All `44` domains and landmarks use uniform `960×540` framing inside the dossier
 Requires **Node.js 18+**.
 
 ```bash
-git clone https://github.com/bitancutiepie/secret-wars-map.git
-cd secret-wars-map
+git clone https://github.com/bitancutiepie/Secret-Warz.git
+cd Secret-Warz
 npm install
 npm run dev
 ```
@@ -104,7 +106,7 @@ Open the local URL Vite prints in your terminal (usually `http://localhost:5173`
 <summary><b>Repository structure</b></summary>
 
 ```text
-secret-wars-map/
+Secret-Warz/
 ├── public/assets/
 │   ├── battleworld-*.png      # 3 seamless 2048×1024 PBR maps (albedo, bump, emissive)
 │   ├── domain-*.jpg           # 44 uniform 960×540 framed comic-cover vignettes

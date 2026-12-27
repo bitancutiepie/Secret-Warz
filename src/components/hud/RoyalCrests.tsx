@@ -106,26 +106,16 @@ export const DoomSealSvg: React.FC<DoomSealSvgProps> = ({ size = 34, className =
   <svg
     width={size}
     height={size}
-    viewBox="0 0 40 40"
+    viewBox="0 0 64 64"
     fill="none"
     aria-hidden="true"
     className={`shrink-0 ${className}`}
   >
-    <circle cx="20" cy="20" r="18.2" stroke="#c9a45c" strokeWidth="1.2" fill="rgba(11, 15, 20, 0.9)" />
-    <circle cx="20" cy="20" r="15" stroke="rgba(201, 164, 92, 0.42)" strokeWidth="0.65" strokeDasharray="2.2 2" />
-    <path d="M20 4.5L22.2 8.2H17.8L20 4.5Z" fill="#e6c887" />
-    <path d="M20 35.5L22.2 31.8H17.8L20 35.5Z" fill="#e6c887" />
-    {/* Stylized sovereign iron crest / angled compass A-monogram */}
-    <path
-      d="M20 9.5L28.8 27.5H24.6L20 17.6L15.4 27.5H11.2L20 9.5Z"
-      fill="rgba(201, 164, 92, 0.16)"
-      stroke="#e6c887"
-      strokeWidth="1.15"
-      strokeLinejoin="round"
-    />
-    <path d="M13 22.8H27" stroke="#22c58b" strokeWidth="1.4" strokeLinecap="round" />
-    <polygon points="20,18.2 22.6,22.8 20,27.4 17.4,22.8" fill="#1f9d6d" stroke="#e6c887" strokeWidth="0.7" />
-    <circle cx="20" cy="22.8" r="1.2" fill="#f3ede0" />
+    <circle cx="32" cy="32" r="30" fill="rgba(7, 10, 14, 0.92)" stroke="#c9a45c" strokeWidth="2" />
+    <circle cx="32" cy="32" r="24" stroke="#22c58b" strokeOpacity="0.45" strokeWidth="1" strokeDasharray="3 2.5" />
+    <polygon points="32,10 50,20 50,44 32,54 14,44 14,20" fill="#0d141b" stroke="#e6c887" strokeWidth="1.4" strokeLinejoin="round" />
+    <path d="M21 24 L25.5 40 L32 28 L38.5 40 L43 24" stroke="#e6c887" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+    <circle cx="32" cy="30" r="2.8" fill="#22c58b" />
   </svg>
 );
 

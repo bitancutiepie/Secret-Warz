@@ -10,7 +10,6 @@ import {
   RotateCcw,
   HelpCircle,
 } from 'lucide-react';
-import { DoomSealSvg } from './RoyalCrests';
 import {
   FONT_DISPLAY,
   FONT_EDITORIAL,
@@ -67,13 +66,19 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({
         className="pointer-events-auto group flex items-center gap-2.5 border px-2.5 py-1.5 sm:px-3.5 sm:py-2 transition-colors hover:border-[rgba(230,200,135,0.46)] cursor-pointer shrink-0"
         style={GLASS_PANEL_STYLE}
       >
-        <DoomSealSvg size={30} className="sm:w-[34px] sm:h-[34px] transition-transform duration-300 group-hover:scale-105" />
+        <img
+          src="/logo.svg"
+          alt="Secret-Warz logo"
+          width={32}
+          height={32}
+          className="w-8 h-8 sm:w-[36px] sm:h-[36px] shrink-0 transition-transform duration-300 group-hover:scale-105"
+        />
         <div className="flex flex-col text-left leading-none">
           <span
             className="text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.2em] text-[#f3ede0]"
             style={FONT_DISPLAY}
           >
-            Secret Wars
+            Secret-Warz
           </span>
           <span
             className="hidden sm:block text-[12px] italic tracking-[0.06em] mt-0.5"

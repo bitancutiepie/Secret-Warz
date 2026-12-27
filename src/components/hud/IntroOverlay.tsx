@@ -178,7 +178,7 @@ export const IntroOverlay: React.FC<IntroOverlayProps> = ({ onEnter, visible }) 
             textShadow: '0 4px 28px rgba(0, 0, 0, 0.85), 0 0 40px rgba(201, 164, 92, 0.18)',
           }}
         >
-          Secret Wars
+          Secret-Warz
         </h1>
 
         <CompassDivider className="w-64 sm:w-80 my-4" accentColor="#e6c887" />
@@ -187,7 +187,7 @@ export const IntroOverlay: React.FC<IntroOverlayProps> = ({ onEnter, visible }) 
           className="text-xl sm:text-2xl italic tracking-[0.06em] mb-3"
           style={{ ...FONT_EDITORIAL, color: '#e6c887' }}
         >
-          God Emperor Doom&apos;s Royal Atlas
+          Royal Atlas of Battleworld
         </p>
 
         <p

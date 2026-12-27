@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Secret-Warz emblem">
+  <defs>
+    <radialGradient id="sw-bg" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#141e27" />
+      <stop offset="68%" stop-color="#0b0f14" />
+      <stop offset="100%" stop-color="#05070a" />
+    </radialGradient>
+    <linearGradient id="sw-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1d9a2" />
+      <stop offset="48%" stop-color="#c9a45c" />
+      <stop offset="100%" stop-color="#9b7d42" />
+    </linearGradient>
+    <linearGradient id="sw-emerald" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ade9c" />
+      <stop offset="55%" stop-color="#22c58b" />
+      <stop offset="100%" stop-color="#146848" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer sovereign medallion -->
+  <circle cx="64" cy="64" r="60" fill="url(#sw-bg)" stroke="url(#sw-gold)" stroke-width="2.8" />
+  <circle cx="64" cy="64" r="52" fill="none" stroke="#c9a45c" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="5 4" />
+
+  <!-- Cardinal astrolabe pips -->
+  <polygon points="64,6 68.5,14 59.5,14" fill="#e6c887" />
+  <polygon points="64,122 68.5,114 59.5,114" fill="#e6c887" />
+  <polygon points="6,64 14,59.5 14,68.5" fill="#22c58b" />
+  <polygon points="122,64 114,59.5 114,68.5" fill="#22c58b" />
+
+  <!-- Tilted orbital armillary arc -->
+  <ellipse cx="64" cy="64" rx="44" ry="15" transform="rotate(-24 64 64)" fill="none" stroke="url(#sw-emerald)" stroke-opacity="0.65" stroke-width="1.6" />
+
+  <!-- Faceted hexagonal Battleworld shield core -->
+  <polygon points="64,20 98,39.5 98,88.5 64,108 30,88.5 30,39.5" fill="#0d141b" stroke="url(#sw-gold)" stroke-width="2.2" stroke-linejoin="round" />
+  <polygon points="64,27 91.5,42.8 91.5,85.2 64,101 36.5,85.2 36.5,42.8" fill="none" stroke="#22c58b" stroke-opacity="0.3" stroke-width="1" />
+
+  <!-- Geometric S-W Battleworld seam monogram -->
+  <path d="M44 48 L52 78 L64 56 L76 78 L84 48" fill="none" stroke="url(#sw-gold)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M42 47 C42 36 86 36 86 47" fill="none" stroke="url(#sw-emerald)" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M49 85 L79 85" stroke="url(#sw-emerald)" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Central incursion star -->
+  <polygon points="64,51 67.8,59 75.5,61.5 67.8,64 64,72 60.2,64 52.5,61.5 60.2,59" fill="url(#sw-emerald)" stroke="#f3ede0" stroke-width="0.9" />
+  <circle cx="64" cy="61.5" r="2.2" fill="#f3ede0" />
+</svg>

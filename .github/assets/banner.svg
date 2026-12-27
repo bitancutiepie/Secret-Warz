@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Secret Wars: Royal Atlas of Battleworld banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Secret-Warz: Royal Atlas of Battleworld banner">
   <style>
     :root {
       --bg1: #070a0e;
@@ -73,8 +73,8 @@
 
   <!-- Title Lockup -->
   <rect x="74" y="66" width="52" height="3" rx="1.5" fill="var(--emerald)" />
-  <text class="kicker" x="140" y="72">GOD EMPEROR DOOM&#39;S ROYAL ATLAS</text>
-  <text class="title" x="72" y="150">SECRET WARS</text>
+  <text class="kicker" x="140" y="72">ROYAL ATLAS OF BATTLEWORLD</text>
+  <text class="title" x="72" y="150">SECRET-WARZ</text>
   <text class="sub" x="74" y="198">Interactive 3D Battleworld globe, 62 character dossiers,</text>
   <text class="sub" x="74" y="228">and an Avengers: Doomsday comic bridge.</text>
   <text class="meta" x="74" y="274">REACT 18  ·  THREE.JS  ·  TYPESCRIPT  ·  40 DOMAINS  ·  4 LANDMARKS</text>
