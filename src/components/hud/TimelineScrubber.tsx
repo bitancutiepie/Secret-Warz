@@ -52,7 +52,7 @@ export const TimelineScrubber: React.FC<TimelineScrubberProps> = ({
                 className="text-[10px] uppercase tracking-[0.2em]"
                 style={{ ...FONT_MONO, color: current.accentHex }}
               >
-                Era {ROMAN_NUMERALS[current.order] ?? current.order} Chronicle
+                Phase {ROMAN_NUMERALS[current.order] ?? current.order}
               </span>
               <h3
                 className="text-sm font-semibold tracking-[0.12em] uppercase text-[#f3ede0]"
@@ -103,7 +103,7 @@ export const TimelineScrubber: React.FC<TimelineScrubberProps> = ({
             type="button"
             onClick={onTogglePlay}
             aria-label={isPlaying ? 'Pause timeline cycle' : 'Auto-advance timeline phases'}
-            title={isPlaying ? 'Pause chronicle playback' : 'Auto-cycle story phases'}
+            title={isPlaying ? 'Pause auto-play' : 'Auto-play story phases'}
             className="shrink-0 flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 border transition-colors cursor-pointer"
             style={{
               borderColor: isPlaying ? `${current.accentHex}99` : 'rgba(201, 164, 92, 0.35)',
@@ -190,8 +190,8 @@ export const TimelineScrubber: React.FC<TimelineScrubberProps> = ({
             type="button"
             onClick={() => setEventsOpen((prev) => !prev)}
             aria-expanded={eventsOpen}
-            aria-label={eventsOpen ? 'Hide key chronicle events' : 'Show key chronicle events'}
-            title="Show key chronicle events"
+            aria-label={eventsOpen ? 'Hide key events' : 'Show key events'}
+            title="Show key events"
             className="shrink-0 whitespace-nowrap inline-flex items-center justify-center gap-1 min-w-[30px] h-7 sm:h-8 px-1.5 sm:px-2.5 border text-[10px] uppercase tracking-[0.14em] transition-colors cursor-pointer"
             style={{
               ...FONT_MONO,

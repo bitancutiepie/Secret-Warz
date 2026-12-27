@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Explore all 40 Battleworld domains, 62 character dossiers, and the road from Avengers: Doomsday on an interactive 3D globe.</b>
+  <b>Explore all 40 Battleworld domains, 62 character profiles, and the road from Avengers: Doomsday on an interactive 3D globe.</b>
 </p>
 
 <p align="center">
@@ -38,33 +38,33 @@ An interactive 3D atlas of **Battleworld** from Jonathan Hickman's 2015 *Secret 
 
 <p align="center">
   <img src=".github/assets/feature-globe.svg" width="32%" alt="3D Voronoi Battleworld globe">
-  <img src=".github/assets/feature-characters.svg" width="32%" alt="62 Character Dossiers">
-  <img src=".github/assets/feature-bridge.svg" width="32%" alt="MCU Bridge and Codex">
+  <img src=".github/assets/feature-characters.svg" width="32%" alt="62 Character Profiles">
+  <img src=".github/assets/feature-bridge.svg" width="32%" alt="MCU Bridge and Guide">
 </p>
 
-- **Interactive 3D sphere**: Convex spherical Power-Voronoi partitioning (`1536×768` ID + SDF seam map) with GLSL bump relief, stitched antique-gold and emerald borders, Fresnel atmosphere, armillary rings, **The Shield** wall at `-32°`, orbiting **Knowhere**, and **The Sun** (Johnny Storm).
+- **Interactive 3D sphere**: All 40 domains mapped cleanly around a 3D globe (`1536×768` seam map) with bumped marble terrain, gold and emerald borders, glowing atmosphere, orbital rings, **The Shield** wall at `-32°`, orbiting **Knowhere**, and **The Sun** (Johnny Storm).
 - **Three timeline phases**: Switch between *Final Incursion*, *God Emperor's Reign*, and *Siege of Doomstadt* to update globe lighting, seams, active phase notes, and faction arcs.
-- **Complete character dossiers**: Browse a filterable **Characters Directory** (`62` figures) or click any character inside a domain, search result, or ally/rival link to open a full profile with portrait art, powers, bio, Phase I–III arcs, key issues, and domain fly-to chips.
+- **Complete character profiles**: Browse a filterable **Characters Directory** (`62` characters) or click any character inside a domain, search result, or ally/rival link to open a full profile with portrait art, powers, bio, Phase I–III arcs, key issues, and domain fly-to chips.
 - **Post-*Doomsday* MCU Bridge**: `28` side-by-side comparisons tagged strictly as **Verified MCU** (24), **Comic Canon** (2), or **Secret Wars Theory** (2).
-- **Search and reading tracker**: `⌘K` / `Ctrl+K` fuzzy search across domains, characters, MCU actors, factions, and bridge entries, plus a `26`-item *Secret Wars* reading checklist saved in `localStorage` and a *1984 vs 2015* origin codex.
+- **Search and reading tracker**: `⌘K` / `Ctrl+K` fuzzy search across domains, characters, MCU actors, factions, and bridge entries, plus a `26`-item *Secret Wars* reading checklist saved in `localStorage` and a *1984 vs 2015* origin guide.
 - **Muted-by-default soundscape**: Procedural Web Audio ambient organ/cosmic drone and subtle UI chimes with zero external audio files.
 
 ## Preview
 
 <p align="center">
   <img src=".github/assets/preview-globe.png" alt="Battleworld 3D globe in God Emperor's Reign phase" width="49%">
-  <img src=".github/assets/preview-dossier.png" alt="Doomstadt domain dossier open beside the 3D globe" width="49%">
+  <img src=".github/assets/preview-dossier.png" alt="Doomstadt domain details panel open beside the 3D globe" width="49%">
 </p>
 
 <p align="center">
   <img src=".github/assets/preview-siege.png" alt="Siege of Doomstadt timeline phase with glowing rebel routes and southern Shield wall" width="80%">
 </p>
 
-<sub>Early captures of the Battleworld globe, Doomstadt dossier, and Siege phase.</sub>
+<sub>Early captures of the Battleworld globe, Doomstadt details panel, and Siege phase.</sub>
 
 ### Sample comic-cover gallery framing
 
-All `44` domains and landmarks use uniform `960×540` framing inside the dossier drawer: dark blurred backdrop, subtle drop shadow, and an antique-gold hairline border.
+All `44` domains and landmarks use uniform `960×540` framing inside the details panel: dark blurred backdrop, subtle drop shadow, and an antique-gold hairline border.
 
 <p align="center">
   <img src="public/assets/domain-doomstadt.jpg" alt="Doomstadt comic gallery frame" width="24%">
@@ -130,12 +130,12 @@ Secret-Warz/
 | Dataset | File | Count |
 |---|---|---|
 | Surface domains & landmarks | `src/data/domains.ts` | 40 realms + 4 orbital landmarks |
-| Character dossiers | `src/data/characters.ts` | 62 characters (55 local portraits, 7 monogram fallbacks) |
-| Factions & 3D route arcs | `src/data/factions.ts` | 10 factions (uniform SVG heraldry), 42 arcs |
+| Character profiles | `src/data/characters.ts` | 62 characters (55 local portraits, 7 monogram fallbacks) |
+| Factions & 3D route arcs | `src/data/factions.ts` | 10 factions (uniform SVG icons), 42 arcs |
 | Timeline phases | `src/data/timeline.ts` | 3 phases (`incursion`, `reign`, `siege`) |
 | MCU-to-Comics bridge | `src/data/mcuBridge.ts` | 28 entries (`24` verified MCU, `2` comic canon, `2` theory) |
 | Reading order checklist | `src/data/readingOrder.ts` | 26 curated items |
-| 1984 Secret Wars codex | `src/data/origin1984.ts` | 7 era comparisons & 5 key moments |
+| 1984 Secret Wars guide | `src/data/origin1984.ts` | 7 era comparisons & 5 key moments |
 
 ### Credits & disclaimer
 

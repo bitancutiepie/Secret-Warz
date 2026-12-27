@@ -207,7 +207,7 @@ export const FactionFilterDock: React.FC<FactionFilterDockProps> = ({
                       borderColor: active ? `${color}77` : 'rgba(201,164,92,0.16)',
                       backgroundColor: 'rgba(5, 7, 10, 0.5)',
                     }}
-                    title={`${faction.arcs.length} chronicle routes`}
+                    title={`${faction.arcs.length} routes`}
                   >
                     {faction.arcs.length}
                   </span>

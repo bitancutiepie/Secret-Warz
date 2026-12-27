@@ -166,7 +166,7 @@ export const IntroOverlay: React.FC<IntroOverlayProps> = ({ onEnter, visible }) 
           className="text-[10px] sm:text-[11px] uppercase tracking-[0.34em] mb-3"
           style={{ ...FONT_MONO, color: '#38d399' }}
         >
-          Incursion Ignition · Plate I · Battleworld
+          Battleworld · Interactive 3D Map
         </p>
 
         {/* Main display lockup */}

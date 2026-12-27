@@ -115,7 +115,7 @@ export const ReadingOrderDrawer: React.FC<ReadingOrderDrawerProps> = ({
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Royal Atlas Codex"
+      aria-label="Reading Order and Guide"
       onClick={onClose}
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[rgba(5,7,10,0.78)] backdrop-blur-sm"
     >
@@ -140,14 +140,14 @@ export const ReadingOrderDrawer: React.FC<ReadingOrderDrawerProps> = ({
                 {activeTab === 'reading-order'
                   ? 'Reading Order Checklist'
                   : activeTab === 'origin-1984'
-                    ? '1984 Origin Codex'
+                    ? '1984 Origin'
                     : 'Atlas Legend & Controls'}
               </h2>
             </div>
             <button
               type="button"
               onClick={onClose}
-              aria-label="Close codex"
+              aria-label="Close guide"
               className="p-2 border border-[rgba(201,164,92,0.3)] text-[#d4cab5] hover:text-[#f3ede0] hover:border-[#e6c887] cursor-pointer"
             >
               <X className="w-4 h-4" />
@@ -193,7 +193,7 @@ export const ReadingOrderDrawer: React.FC<ReadingOrderDrawerProps> = ({
               <div className="border border-[rgba(201,164,92,0.26)] bg-[rgba(14,19,26,0.72)] p-3.5">
                 <div className="flex items-center justify-between gap-2 mb-2">
                   <span className="text-[11px] uppercase tracking-[0.18em] text-[#e6c887]" style={FONT_MONO}>
-                    Chronicle Progress
+                    Reading Progress
                   </span>
                   <span className="text-xs text-[#f3ede0] tabular-nums" style={FONT_MONO}>
                     {readCount} / {items.length} read ({pct}%)
@@ -456,7 +456,7 @@ export const ReadingOrderDrawer: React.FC<ReadingOrderDrawerProps> = ({
                   {[
                     { Icon: Move, title: 'Orbit Globe', desc: 'Click and drag (or single-finger swipe) to rotate Battleworld.' },
                     { Icon: ZoomIn, title: 'Zoom & Inspect', desc: 'Scroll wheel or pinch to zoom closer into stitched domain seams.' },
-                    { Icon: MousePointerClick, title: 'Select Domain / Landmark', desc: 'Click any region, The Shield, Knowhere moon, or The Sun to open its dossier.' },
+                    { Icon: MousePointerClick, title: 'Select Realm / Landmark', desc: 'Click any region, The Shield, Knowhere moon, or The Sun to view its details.' },
                     { Icon: Search, title: 'Command Search (⌘K / Ctrl+K)', desc: 'Jump to any realm, character, faction, or MCU actor.' },
                   ].map(({ Icon, title, desc }, i) => (
                     <div

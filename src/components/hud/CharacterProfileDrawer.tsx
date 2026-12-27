@@ -127,7 +127,11 @@ export const CharacterProfileDrawer: React.FC<CharacterProfileDrawerProps> = ({
     const chipColor = variant === 'ally' ? '#38d399' : '#e06666';
     const thumb = assets.characterPortraits?.[cid];
     const showThumb = Boolean(thumb) && !brokenChipImgs[cid];
-    const label = rec?.alias || rec?.name || cid;
+    // Prefer shorter name/alias so chips don't truncate long titles
+    const label =
+      rec && rec.alias && rec.alias.length <= 22
+        ? rec.alias
+        : rec?.name || rec?.alias || cid;
 
     return (
       <button
@@ -176,7 +180,7 @@ export const CharacterProfileDrawer: React.FC<CharacterProfileDrawerProps> = ({
   return (
     <aside
       role="dialog"
-      aria-label={`Character dossier for ${character.alias || character.name}`}
+      aria-label={`Character profile for ${character.alias || character.name}`}
       className="animate-atlas-slide-right pointer-events-auto fixed right-3 top-[68px] bottom-[96px] sm:right-5 sm:top-[76px] sm:bottom-[98px] z-[60] w-[calc(100vw-24px)] sm:w-[416px] md:w-[440px] flex flex-col border overflow-hidden"
       style={GLASS_MODAL_STYLE}
     >
@@ -189,7 +193,7 @@ export const CharacterProfileDrawer: React.FC<CharacterProfileDrawerProps> = ({
             className="text-[10px] uppercase tracking-[0.2em] text-[#e6c887] whitespace-nowrap"
             style={FONT_MONO}
           >
-            Character Dossier
+            Character Profile
           </span>
           {character.sourceReality && (
             <>
@@ -357,7 +361,7 @@ export const CharacterProfileDrawer: React.FC<CharacterProfileDrawerProps> = ({
 
         {/* Phase Arcs (I / II / III) */}
         <div>
-          <CompassDivider label="Chronicle Phase Arcs" className="mb-2.5" />
+          <CompassDivider label="Story by Phase" className="mb-2.5" />
           <div className="space-y-2">
             {PHASE_ORDER.map((pid) => {
               const present = character.appearsInPhases.includes(pid);

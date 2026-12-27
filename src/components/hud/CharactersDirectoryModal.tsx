@@ -24,6 +24,7 @@ export interface CharactersDirectoryModalProps {
   domains: DomainRecord[];
   factions: FactionRecord[];
   assets: AtlasAssets;
+  profileOpen?: boolean;
   onClose: () => void;
   onSelectCharacter: (id: string) => void;
   onFlyTo: (domainId: string) => void;
@@ -57,6 +58,7 @@ export const CharactersDirectoryModal: React.FC<CharactersDirectoryModalProps> =
   domains,
   factions,
   assets,
+  profileOpen = false,
   onClose,
   onSelectCharacter,
   onFlyTo,
@@ -123,7 +125,9 @@ export const CharactersDirectoryModal: React.FC<CharactersDirectoryModalProps> =
       aria-modal="true"
       aria-label="Battleworld Characters Directory"
       onClick={onClose}
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[rgba(5,7,10,0.78)] backdrop-blur-sm"
+      className={`fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[rgba(5,7,10,0.78)] backdrop-blur-sm transition-[padding] duration-300 ${
+        profileOpen ? 'lg:pr-[468px] lg:justify-start' : ''
+      }`}
     >
       <div
         onClick={(e) => e.stopPropagation()}
@@ -141,7 +145,7 @@ export const CharactersDirectoryModal: React.FC<CharactersDirectoryModalProps> =
             >
               <Users className="w-3.5 h-3.5 text-[#38d399]" />
               <span>
-                Dramatis Personae · {filtered.length} / {characters.length} Figures
+                {filtered.length} of {characters.length} Characters
               </span>
             </div>
             <h2
@@ -218,7 +222,7 @@ export const CharactersDirectoryModal: React.FC<CharactersDirectoryModalProps> =
               }}
             >
               <Globe2 className="w-3.5 h-3.5" />
-              MCU-Mapped
+              In MCU
             </button>
           </div>
 
@@ -338,7 +342,7 @@ export const CharactersDirectoryModal: React.FC<CharactersDirectoryModalProps> =
                               className="text-[9px] uppercase tracking-[0.2em] text-[#b8ae99] mt-1"
                               style={FONT_MONO}
                             >
-                              Dossier
+                              Profile
                             </span>
                           </div>
                         )}
@@ -426,8 +430,8 @@ export const CharactersDirectoryModal: React.FC<CharactersDirectoryModalProps> =
           className="shrink-0 flex items-center justify-between gap-3 px-5 py-2 border-t border-[rgba(201,164,92,0.18)] bg-[rgba(7,10,14,0.86)] text-[10px] text-[#9ca3af]"
           style={FONT_MONO}
         >
-          <span>Select a card to open its dossier · Esc to close</span>
-          {hasCredits && <span className="hidden sm:inline">Portraits from Marvel Database Fandom</span>}
+          <span>Click a card to open their profile · Esc to close</span>
+          {hasCredits && <span className="hidden sm:inline">Portraits via OpenLibrary &amp; Wikimedia Commons</span>}
         </div>
       </div>
     </div>

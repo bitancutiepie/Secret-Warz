@@ -56,14 +56,14 @@ export const GLASS_MODAL_STYLE: CSSProperties = {
 };
 
 export const CATEGORY_LABELS: Record<DomainCategory, string> = {
-  capital: 'Sovereign Seat',
+  capital: 'Capital',
   core: 'Core Realm',
-  northern: 'Northern March',
-  eastern: 'Eastern Dominion',
-  western: 'Western Frontier',
-  'southern-danger': 'Southern Deadzone',
-  fringe: 'Outer Fringe',
-  orbital: 'Orbital Landmark',
+  northern: 'North',
+  eastern: 'East',
+  western: 'West',
+  'southern-danger': 'South (Threat Zone)',
+  fringe: 'Borderlands',
+  orbital: 'Landmark',
 };
 
 export const CONFIDENCE_META: Record<

@@ -1370,7 +1370,7 @@ export const DOMAINS: DomainRecord[] = [
     sourceReality: 'Earth-15513 (Age of Ultron Quarantine)',
     inspiredEvent: 'Age of Ultron vs. Marvel Zombies (2015)',
     baron: 'Lord Ultron',
-    baronTitle: 'Machine Sovereign Beyond The Shield',
+    baronTitle: 'Machine Ruler Beyond The Shield',
     summary:
       'Nothing organic breathes in Perfection, a continent of black obsidian towers, chrome grids, and cold optical arrays stretching to the south pole. Lord Ultron churns out drone armies nonstop to purge the zombies next door in The Deadlands.',
     keyCharacters: ['ultron'],

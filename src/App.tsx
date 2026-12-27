@@ -309,6 +309,7 @@ export function App() {
             domains={allDomains}
             factions={FACTIONS}
             assets={ATLAS_ASSETS}
+            profileOpen={Boolean(selectedCharacter)}
             onClose={() => setActiveModal(null)}
             onSelectCharacter={handleOpenCharacter}
             onFlyTo={handleFlyTo}

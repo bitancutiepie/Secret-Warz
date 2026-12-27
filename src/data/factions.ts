@@ -9,7 +9,7 @@ export const FACTIONS: FactionRecord[] = [
     leader: 'God Emperor Victor von Doom',
     headquartersId: 'doomstadt',
     summary:
-      'The sovereign priesthood and Foundation governing Battleworld from Castle Doom in Doomstadt. Anchored by Victor von Doom, his consort Susan, Franklin and Valeria, Sheriff Strange, and the captive Molecule Man whose power sustains the planet.',
+      'The ruling priesthood and Foundation running Battleworld from Castle Doom in Doomstadt. Anchored by Victor von Doom, his consort Susan, Franklin and Valeria, Sheriff Strange, and the captive Molecule Man whose power sustains the planet.',
     arcs: [
       {
         fromDomainId: 'doomstadt',
@@ -257,7 +257,7 @@ export const FACTIONS: FactionRecord[] = [
   },
   {
     id: 'x-men',
-    name: 'Mutant Houses & X-Sovereigns',
+    name: 'Mutant Houses & X-Realms',
     shortName: 'X-Houses',
     colorHex: '#5ca376',
     leader: 'Apocalypse, Magneto & Scott Summers',

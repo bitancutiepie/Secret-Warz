@@ -126,7 +126,7 @@ export const McuBridgeDrawer: React.FC<McuBridgeDrawerProps> = ({
           <div>
             <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.22em] text-[#5ef0b5] mb-1" style={FONT_MONO}>
               <GitCompareArrows className="w-3.5 h-3.5" />
-              <span>Post-Doomsday Briefing · {entries.length} Dossiers</span>
+              <span>After Doomsday · {entries.length} Characters &amp; Teams</span>
             </div>
             <h2
               className="text-xl sm:text-2xl font-semibold uppercase tracking-[0.1em] text-[#f3ede0]"
@@ -228,7 +228,7 @@ export const McuBridgeDrawer: React.FC<McuBridgeDrawerProps> = ({
           {filtered.length === 0 ? (
             <div className="py-12 text-center">
               <p className="text-sm uppercase tracking-[0.16em] text-[#e6c887]" style={FONT_DISPLAY}>
-                No Matching Dossiers
+                No Matches
               </p>
               <p className="text-xs text-[#9ca3af] mt-1" style={FONT_UI}>
                 Clear a filter or search term to see all {entries.length} entries.

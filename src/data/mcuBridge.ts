@@ -9,7 +9,7 @@ export const MCU_BRIDGE: McuBridgeEntry[] = [
     group: 'doom',
     doomsdayStatus:
       'In Avengers: Doomsday (released Dec 18, 2026), Doom originates from Earth-828, blames the Avengers’ timeline tampering for his family’s loss during an incursion, wears a face identical to Tony Stark (revealed when Thor rips off his mask), defeats the coalition, extracts the World Heart from Loki, and builds Battleworld under his rule.',
-    comicCounterpart: 'God Emperor Doom (Supreme Sovereign of Battleworld)',
+    comicCounterpart: 'God Emperor Doom (Supreme Ruler of Battleworld)',
     comicDomainId: 'doomstadt',
     bridgeExplanation:
       'In Hickman’s 2015 Secret Wars, Victor von Doom destroys the Beyonders using Owen Reece (Molecule Man) as a multiversal bomb, salvages remnants of dead realities into Battleworld, and rules from Castle Doom in Doomstadt for eight years while insisting his dictatorship is mercy.',

@@ -834,10 +834,15 @@ export function BattleworldGlobe(props: BattleworldGlobeProps) {
           const sx = (projVec.x * 0.5 + 0.5) * canvasW;
           const sy = (-projVec.y * 0.5 + 0.5) * canvasH;
 
-          // Margin cull to avoid clipping top navbar / bottom timeline scrubber
-          const topPad = 82;
-          const bottomPad = 88;
-          if (sx < 40 || sx > canvasW - 40 || sy < topPad || sy > canvasH - bottomPad) {
+          // Offset Doomstadt label slightly below the glowing north-pole spire beacon
+          const labelY = id === 'doomstadt' ? sy + 28 : sy;
+
+          // Margin cull to avoid clipping top navbar, bottom timeline scrubber, or left filter dock
+          const topPad = 94;
+          const bottomPad = 90;
+          const leftPad = canvasW >= 1024 ? 292 : 40;
+          const rightPad = 48;
+          if (sx < leftPad || sx > canvasW - rightPad || labelY < topPad || labelY > canvasH - bottomPad) {
             el.style.opacity = '0';
             el.style.pointerEvents = 'none';
             continue;
@@ -870,7 +875,7 @@ export function BattleworldGlobe(props: BattleworldGlobeProps) {
             el,
             id,
             x: sx,
-            y: sy,
+            y: labelY,
             w: estW,
             h: estH,
             priority,

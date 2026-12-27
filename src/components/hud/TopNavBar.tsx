@@ -162,7 +162,7 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({
         <button
           type="button"
           onClick={() => onOpenModal('origin-1984')}
-          title="1984 Secret Wars Origin Codex"
+          title="1984 Secret Wars Origin"
           aria-pressed={activeModal === 'origin-1984'}
           className={navBtnClass(activeModal === 'origin-1984')}
           style={navBtnStyle(activeModal === 'origin-1984')}

@@ -150,7 +150,7 @@ export const DomainDossierDrawer: React.FC<DomainDossierDrawerProps> = ({
 
   return (
     <aside
-      aria-label={`Dossier for ${domain.name}`}
+      aria-label={`Details for ${domain.name}`}
       className="animate-atlas-slide-right pointer-events-auto fixed right-3 top-[68px] bottom-[96px] sm:right-5 sm:top-[76px] sm:bottom-[98px] z-20 w-[calc(100vw-24px)] sm:w-[392px] md:w-[416px] flex flex-col border overflow-hidden"
       style={GLASS_MODAL_STYLE}
     >
@@ -177,8 +177,8 @@ export const DomainDossierDrawer: React.FC<DomainDossierDrawerProps> = ({
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close domain dossier"
-          title="Close dossier (Esc)"
+          aria-label="Close realm details"
+          title="Close (Esc)"
           className="p-1.5 border border-[rgba(201,164,92,0.28)] text-[#d4cab5] hover:text-[#f3ede0] hover:border-[#e6c887] transition-colors cursor-pointer"
         >
           <X className="w-3.5 h-3.5" />
@@ -320,7 +320,7 @@ export const DomainDossierDrawer: React.FC<DomainDossierDrawerProps> = ({
                   className="block text-[10px] uppercase tracking-[0.18em] text-[#b8ae99]"
                   style={FONT_MONO}
                 >
-                  {domain.baronTitle || 'Sovereign Ruler'}
+                  {domain.baronTitle || 'Ruler'}
                 </span>
                 <p className="text-sm font-medium text-[#f3ede0]" style={FONT_UI}>
                   {domain.baron}
